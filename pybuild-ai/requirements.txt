@@ -1,3 +1,0 @@
-# Milestone 1 uses the Python standard library for core configuration and setup.
-# Testing dependency:
-pytest>=8.0.0
